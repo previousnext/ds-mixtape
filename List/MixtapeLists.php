@@ -6,10 +6,7 @@ namespace PreviousNext\Ds\Mixtape\List;
 
 final class MixtapeLists {
 
-  /**
-   * @var array<class-string<\Pinto\List\ObjectListInterface>>
-   */
-  public const Lists = [
+  public const array Lists = [
     MixtapeAtoms::class,
     MixtapeComponents::class,
     MixtapeGlobal::class,

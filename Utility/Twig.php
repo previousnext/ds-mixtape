@@ -9,6 +9,6 @@ namespace PreviousNext\Ds\Mixtape\Utility;
  */
 final class Twig {
 
-  public const NAMESPACE = 'mixtape';
+  public const string NAMESPACE = 'mixtape';
 
 }
